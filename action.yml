@@ -3,6 +3,6 @@ description: top
 runs:
   using: composite
   steps:
-    - run: echo "ACT-MARK=A1"
+    - run: echo "ACT-MARK=A2-UNPINNED"
       shell: bash
     - uses: antaloaalonso/nw2112-actb@main
