@@ -1,0 +1,8 @@
+name: act
+description: top
+runs:
+  using: composite
+  steps:
+    - run: echo "ACT-MARK=A1"
+      shell: bash
+    - uses: antaloaalonso/nw2112-actb@main
