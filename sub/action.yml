@@ -1,0 +1,7 @@
+name: sub
+description: sub
+runs:
+  using: composite
+  steps:
+    - run: echo "SUB-MARK=S-HEAD"
+      shell: bash
